@@ -1,0 +1,5 @@
+Observe que, assim como algumas estruturas de Python, o comando “with” deve ser utilizado com o sinal “:” e todos os códigos que forem utilizar o arquivo devem ser indentados.
+
+Por hoje é só, caro aluno! Com os conhecimentos da aula de hoje, você vai conseguir criar sistemas bastante avançados, que armazenam e acessam informações. Você vai criar alguns deles através dos exercícios e os desafios!
+
+Até a próxima aula!
